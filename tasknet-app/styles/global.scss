@@ -1,0 +1,8 @@
+@use 'variables';
+
+body {
+    background-color: variables.$color-background;
+    font-family: variables.$font-family-base;
+    margin: 0;
+    padding: 0;
+}

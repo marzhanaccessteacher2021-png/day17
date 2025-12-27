@@ -1,0 +1,23 @@
+.headerCard {
+  background: #5c5b79; // nice purple
+  color: rgb(19, 1, 1);
+  padding: 24px;
+  border-radius: 6px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  &:hover {
+    transform: translateY(-6px) scale(1.02); // lift effect
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2); // stronger shadow
+  }
+}
